@@ -19,6 +19,7 @@
 <td width="45%" align="center" valign="middle">
   <img src="arcade-ezgif.com-video-to-gif-converter.gif" width="350" alt="Arcade Console Gameplay" />
 </td>
+
 ---
 
 ## 🎯 Ziel des Projekts
