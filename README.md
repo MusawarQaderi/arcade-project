@@ -1,10 +1,8 @@
 # 🕹️ Arcade Console
 
 <div align="center">
-<td width="55%" valign="middle">
-  <a href="https://github.com/MusawarQaderi/arcade-project">
-    <img src="https://img.shields.io/badge/🕹️_Arcade_Project-1E293B?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Arcade Project Repo" />
-  </a>
+   
+  <img src="arcade-ezgif.com-video-to-gif-converter.gif" width="350" alt="Arcade Console Gameplay" />
   <p><b>Ein Retro-Arcade-Konzept für den Raspberry Pi Pico 2W mit MicroPython.</b></p>
   
   <p>
